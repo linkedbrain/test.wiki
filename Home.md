@@ -2,3 +2,5 @@
 
 `$ !4`
 `service sshd restart`
+
+[https://github.com/yeghishe/minimal-scala-akka-http-seed](https://github.com/yeghishe/minimal-scala-akka-http-seed)
