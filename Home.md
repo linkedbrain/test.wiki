@@ -6,3 +6,7 @@
 [https://github.com/yeghishe/minimal-scala-akka-http-seed](https://github.com/yeghishe/minimal-scala-akka-http-seed)
 
 [http://www.artificialworlds.net/blog/category/bash/](http://www.artificialworlds.net/blog/category/bash/)
+
+Mixing HTML Pages Inside Your WebGL
+http://learningthreejs.com/blog/2013/04/30/closing-the-gap-between-html-and-webgl/
+http://adndevblog.typepad.com/cloud_and_mobile/2015/07/embedding-webpages-in-a-3d-threejs-scene.html
