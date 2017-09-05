@@ -7,4 +7,5 @@
 
 Learning Three.js: the JavaScript 3D Library for WebGL - Second Edition (ISBN: 9781784392215)
 [https://github.com/josdirksen/learning-threejs](https://github.com/josdirksen/learning-threejs)
+
 [http://www.smartjava.org/content/all-109-examples-my-book-threejs-threejs-version-r63](http://www.smartjava.org/content/all-109-examples-my-book-threejs-threejs-version-r63)
