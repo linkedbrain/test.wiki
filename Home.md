@@ -14,5 +14,8 @@ Mixing HTML Pages Inside Your WebGL
 http://learningthreejs.com/blog/2013/04/30/closing-the-gap-between-html-and-webgl/
 http://adndevblog.typepad.com/cloud_and_mobile/2015/07/embedding-webpages-in-a-3d-threejs-scene.html
 
+# functional programing in scala
+[https://github.com/fpinscala/fpinscala](https://github.com/fpinscala/fpinscala)
+
 상업적 가능 무료 한글 폰트
 [https://sir.kr/ds_tip/497](https://sir.kr/ds_tip/497)
